@@ -18,11 +18,6 @@ usercache.json
 usernamecache.json
 .fabric/
 
-# Optional: Track configuration files but ignore actual large plugin folders
-# Remove the '#' from the lines below if you only want to track plugin configs
-# plugins/*
-# !plugins/*.yml
-
 # PaperMC specific files
 .paper-jar-data/
 cache/
