@@ -58,7 +58,7 @@ factions:
         - send-invites
         - view-power
         - teleport-home
-    Elder:
+    Officer:
       priority: 10
       default-permissions:
         - send-invites
@@ -163,7 +163,7 @@ factions:
         color: "FFFF00"
         opacity: 0.3
     show-zones: true # This will show the zones on the dynmap. If set to false, the zones will be hidden, useful for servers where zones may already get rendered by a different plugin
-    show-homes: true # This will show the homes of factions on the dynmap if the homes module is enabled. If set to false, the homes will be hidden
+    show-homes: false # This will show the homes of factions on the dynmap if the homes module is enabled. If set to false, the homes will be hidden
     color-faction-claims: true # This will color claims on dynmap based on the faction's color. Named colors will have more priority
     marker-set:
       id: "factions" # The id of the marker set on the dynmap. When changed, the old marker has to be removed manually
@@ -178,17 +178,17 @@ factions:
   # This section represents the constants mentioned in the wilderness module documentation.
   # If you have no clue what you're doing here, a good place to start looking would be the wilderness module documentation
   wilderness:
-    cooldown-unit: SECONDS # The time unit this value will be interpreted as. Some more common possibilities are: SECONDS, MINUTES, HOURS and DAYS
-    cooldown-value: 30 # The time the player has to wait before being able to use the command again
+    cooldown-unit: HOURS # The time unit this value will be interpreted as. Some more common possibilities are: SECONDS, MINUTES, HOURS and DAYS
+    cooldown-value: 4 # The time the player has to wait before being able to use the command again
     included-zones: # The zones that should be considered as wilderness. This is a list of zone names
       - unmanaged
       - default
-    gain-resistance: true # If set to true, the player will gain resistance for 10 seconds when teleporting to the wilderness
+    gain-resistance: false # If set to true, the player will gain resistance for 10 seconds when teleporting to the wilderness
     resistance-duration: 10 # The duration the player will gain resistance for if gain-resistance is set to true. This is the time in seconds
     resistance-amplifier: 5 # The amplifier of the resistance effect
     prevent-spawn-over-liquids: true # If set to true, the player won't be teleported over bodies of water
     stand-still-unit: SECONDS # The time unit this value will be interpreted as. Some more common possibilities are: SECONDS, MINUTES, HOURS and DAYS
-    stand-still-value: 5 # The time the player has to stand still before being teleported
+    stand-still-value: 7 # The time the player has to stand still before being teleported
     blacklisted-biomes:
       - OCEAN
     usage-limit: -1 # The amount of times a player can use this command to teleport to wilderness. -1 means no limit
@@ -262,8 +262,8 @@ zones:
 
     # Protection rules - Define how chunks should get protected. They only apply for people not owning the chunk (Except always-protect) has been set to true
     protection:
-      player-damage-animal: true # Prevent animals from being damaged in a claim by a player
-      player-damage-villager: true # Prevent villagers from being damaged in a claim by a player
+      player-damage-animal: false # Prevent animals from being damaged in a claim by a player
+      player-damage-villager: false # Prevent villagers from being damaged in a claim by a player
       player-damage-golem: false # Prevent damage to Iron Golems in a claim by a player
       golem-damage-player: false # Prevent damage to players by Iron Golems in a claim
       player-damage-monster: false # Prevent damage to monsters in a claim by a player
@@ -271,19 +271,19 @@ zones:
       player-damage-boss: false # Prevent damage to bosses in a claim by a player
       boss-damage-player: false # Prevent damage to players by bosses in a claim
       trampling: false # Prevent farmland from being trampled in a claim
-      bucket-usage: false # Prevent using buckets in a claim
+      bucket-usage: true # Prevent using buckets in a claim
       mob-spawn: false # Prevent mobs from spawning in a claim
       mob-destruction: false # Prevent mobs from destroying blocks in a claim
       creeper-explosion: false # Prevent creeper explosions in a claim
       general-pvp: false # Prevent general PvP in a claims. This means any sort of pvp
       in-faction-pvp: true # Prevent PvP between faction members in a claim
-      minecart-damage: true # Prevent minecarts being destroyed in a claim
+      minecart-damage: false # Prevent minecarts being destroyed in a claim
       block-place: true # Prevent placing blocks in a claim
       entity-spawned-by-egg: true # Prevent spawning entities using spawn eggs in a claim
       explosions: false # Prevent explosions to occur in a claim
       block-break: true # Prevent breaking blocks in a claim
       block-interaction: true # Prevent interacting with blocks in a claim
-      entity-interaction: true # Prevent interacting with entities in a claim
+      entity-interaction: false # Prevent interacting with entities in a claim
       entity-break-hanging: true # Prevent breaking hanging entities (like paintings or itemframes) in a claim
       entity-place: true # Prevent placing entities in a claim
   safezone:
