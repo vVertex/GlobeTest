@@ -16,7 +16,7 @@
 _version: 31
 anticheat:
   anti-xray:
-    enabled: false
+    enabled: true
     engine-mode: 1
     hidden-blocks:
     - copper_ore
@@ -42,7 +42,7 @@ anticheat:
     - emerald_ore
     - deepslate_emerald_ore
     - ender_chest
-    lava-obscures: false
+    lava-obscures: true
     max-block-height: 64
     replacement-blocks:
     - stone
@@ -78,7 +78,7 @@ entities:
     do-collision-entity-lookups: true
     tick: true
   behavior:
-    allow-spider-world-border-climbing: true
+    allow-spider-world-border-climbing: false
     baby-zombie-movement-modifier: 0.5
     cooldown-failed-beehive-releases: true
     disable-chest-cat-detection: false
@@ -111,7 +111,7 @@ entities:
     piglins-guard-chests: true
     pillager-patrols:
       disable: false
-      spawn-chance: 0.2
+      spawn-chance: 0.025
       spawn-delay:
         per-player: false
         ticks: 12000
