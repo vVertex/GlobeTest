@@ -7,6 +7,9 @@ world_the_end/
 bundler/
 cache/
 
+# Ignore the main server executable
+paper-1.21.11-132.jar
+
 # Ignore logs and crash reports
 logs/
 crash-reports/
