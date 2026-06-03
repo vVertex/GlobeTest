@@ -4,8 +4,6 @@ world_nether/
 world_the_end/
 
 # Ignore server software and libraries
-*.jar
-libraries/
 bundler/
 cache/
 
