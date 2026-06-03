@@ -1,5 +1,6 @@
 # Ignore the massive world maps and player data
 world/
+world_old/
 world_nether/
 world_the_end/
 
