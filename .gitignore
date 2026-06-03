@@ -1,0 +1,29 @@
+# Ignore the massive world maps and player data
+world/
+world_nether/
+world_the_end/
+
+# Ignore server software and libraries
+*.jar
+libraries/
+bundler/
+cache/
+
+# Ignore logs and crash reports
+logs/
+crash-reports/
+
+# Ignore dynamic runtime data and player caches
+usercache.json
+usernamecache.json
+.fabric/
+
+# Optional: Track configuration files but ignore actual large plugin folders
+# Remove the '#' from the lines below if you only want to track plugin configs
+# plugins/*
+# !plugins/*.yml
+
+# PaperMC specific files
+.paper-jar-data/
+cache/
+bundler/
