@@ -1,0 +1,386 @@
+# ============================================================
+# Factions Messages Configuration
+# ============================================================
+# All plugin messages can be customized here.
+#
+# Color Codes:
+# - Use & for color codes: &a = green, &c = red, &6 = gold, etc.
+# - Use &#RRGGBB or {#RRGGBB} for hex colors
+#
+# Placeholders:
+# - {player} = Player name
+# - {faction} = Faction name
+# - {target} = Target name
+# - {amount} = Numeric amount
+# - {power} = Power value
+# - {land} = Land count
+# - {balance} = Bank balance
+# - {role} = Role/rank name
+# - {relation} = Relation type
+# - {x}, {z} = Coordinates
+# ============================================================
+
+# Message prefix - added before most messages
+prefix: "&7[&6Factions&7] "
+
+# ============================================================
+# General Messages
+# ============================================================
+general:
+  no-permission: "&cYou don't have permission to do that."
+  player-only: "&cThis command can only be used by players."
+  player-not-found: "&cPlayer not found: {player}"
+  faction-not-found: "&cFaction not found: {faction}"
+  unknown-command: "&cUnknown command. Use &e/f help &cfor a list of commands."
+  command-error: "&cAn error occurred while executing this command."
+  invalid-number: "&cInvalid number: {input}"
+  on-cooldown: "&cYou must wait {seconds} seconds before doing that again."
+
+# ============================================================
+# Faction Creation
+# ============================================================
+create:
+  success: "&aFaction &e{faction}&a created successfully!"
+  already-in-faction: "&cYou must leave your current faction first."
+  name-taken: "&cThat faction name is already taken."
+  name-too-short: "&cFaction name must be at least {min} characters."
+  name-too-long: "&cFaction name cannot exceed {max} characters."
+  name-invalid: "&cFaction names can only contain letters and numbers."
+  not-enough-money: "&cYou need &e${amount}&c to create a faction."
+
+# ============================================================
+# Faction Joining/Leaving
+# ============================================================
+join:
+  success: "&aYou have joined &e{faction}&a!"
+  not-invited: "&cYou haven't been invited to that faction."
+  faction-full: "&cThat faction is full."
+  already-in-faction: "&cYou are already in a faction."
+  player-joined: "&e{player}&7 has joined the faction."
+
+leave:
+  success: "&aYou have left &e{faction}&a."
+  not-in-faction: "&cYou are not in a faction."
+  leader-must-promote: "&cYou must promote someone to leader before leaving."
+  last-member: "&cYou are the last member. Use &e/f disband&c instead."
+  player-left: "&e{player}&7 has left the faction."
+
+# ============================================================
+# Invitations
+# ============================================================
+invite:
+  success: "&aInvited &e{player}&a to join the faction."
+  already-invited: "&c{player} has already been invited."
+  already-member: "&c{player} is already a member of this faction."
+  cancelled: "&aInvitation to &e{player}&a has been cancelled."
+  received: "&aYou have been invited to join &e{faction}&a!"
+  received-hint: "&7Type &e/f join {faction}&7 to accept."
+  expired: "&cYour invitation to {faction} has expired."
+
+# ============================================================
+# Kicking
+# ============================================================
+kick:
+  success: "&aKicked &e{player}&a from the faction."
+  cannot-kick-self: "&cYou cannot kick yourself."
+  cannot-kick-higher: "&cYou cannot kick someone with a higher rank."
+  not-member: "&c{player} is not a member of this faction."
+  player-kicked: "&cYou have been kicked from &e{faction}&c."
+  broadcast: "&e{player}&7 was kicked by &e{kicker}&7."
+
+# ============================================================
+# Disbanding
+# ============================================================
+disband:
+  success: "&aFaction &e{faction}&a has been disbanded."
+  confirm: "&cType &e/f disband confirm&c to confirm disbanding your faction."
+  cancelled: "&eFaction disband cancelled."
+  broadcast: "&cThe faction &e{faction}&c has been disbanded."
+
+# ============================================================
+# Ranks/Roles
+# ============================================================
+promote:
+  success: "&aPromoted &e{player}&a to &e{role}&a."
+  already-leader: "&c{player} is already the leader."
+  max-rank: "&c{player} is already at the highest rank."
+  not-member: "&c{player} is not in your faction."
+  broadcast: "&e{player}&7 has been promoted to &e{role}&7."
+
+demote:
+  success: "&aDemoted &e{player}&a to &e{role}&a."
+  already-lowest: "&c{player} is already at the lowest rank."
+  cannot-demote-leader: "&cYou cannot demote the leader."
+  cannot-demote-higher: "&cYou cannot demote someone with a higher rank."
+  broadcast: "&e{player}&7 has been demoted to &e{role}&7."
+
+leader:
+  success: "&aTransferred leadership to &e{player}&a."
+  not-leader: "&cOnly the faction leader can do this."
+  target-not-member: "&c{player} is not in your faction."
+  broadcast: "&e{player}&7 is now the faction leader!"
+
+# ============================================================
+# Territory
+# ============================================================
+claim:
+  success: "&aClaimed this chunk for &e{faction}&a."
+  success-multiple: "&aClaimed &e{count}&a chunks for &e{faction}&a."
+  already-claimed: "&cThis chunk is already claimed by &e{faction}&c."
+  no-power: "&cYour faction doesn't have enough power to claim more land."
+  too-far: "&cThis claim is too far from your other territory."
+  not-connected: "&cClaims must be connected to existing territory."
+  too-close-enemy: "&cYou cannot claim this close to &e{faction}&c."
+  not-enough-money: "&cYour faction needs &e${amount}&c to claim this land."
+  at-limit: "&cYour faction has reached its land limit."
+  # Chunked claim messages (for large bulk operations)
+  processing: "&eProcessing {count} chunks..."
+  progress: "&7Claiming... {percent}% ({claimed} claimed, {failed} failed)"
+  cancelled: "&cClaim operation was cancelled."
+  complete-circle: "&aClaimed &e{count}&a chunks in a circle of radius {radius}."
+  complete-square: "&aClaimed &e{count}&a chunks in a {size}x{size} square."
+  complete-fill: "&aClaimed &e{count}&a chunks using fill."
+  worldguard-blocked: "&7({count} chunks protected by WorldGuard)"
+  power-limit-reached: "&7({count} chunks failed due to power limit)"
+  owned-by-others: "&7({count} chunks owned by others)"
+
+unclaim:
+  success: "&aUnclaimed this chunk."
+  success-multiple: "&aUnclaimed &e{count}&a chunks."
+  not-claimed: "&cThis chunk is not claimed by your faction."
+  cannot-unclaim-home: "&cYou cannot unclaim the chunk containing your home."
+
+unclaimall:
+  success: "&aUnclaimed all &e{count}&a chunks."
+  confirm: "&cType &e/f unclaimall confirm&c to unclaim all land."
+
+autoclaim:
+  enabled: "&aAuto-claim enabled. Walk to claim new territory."
+  disabled: "&aAuto-claim disabled."
+  for-faction: "&aAuto-claiming for &e{faction}&a."
+
+# ============================================================
+# Home & Warps
+# ============================================================
+home:
+  teleported: "&aTeleported to faction home."
+  teleporting: "&aTeleporting in &e{seconds}&a seconds..."
+  no-home: "&cYour faction doesn't have a home set."
+  not-in-territory: "&cFaction home must be in your territory."
+  set-success: "&aFaction home has been set."
+  cancelled: "&cTeleport cancelled - you moved!"
+
+warp:
+  teleported: "&aTeleported to warp &e{warp}&a."
+  not-found: "&cWarp not found: {warp}"
+  set-success: "&aWarp &e{warp}&a has been set."
+  deleted: "&aWarp &e{warp}&a has been deleted."
+  at-limit: "&cYour faction has reached its warp limit ({max})."
+  list-header: "&6Faction Warps:"
+  list-entry: "&7- &e{warp}"
+  list-empty: "&7No warps set."
+
+# ============================================================
+# Economy & Bank
+# ============================================================
+bank:
+  balance: "&6Faction Bank: &e${balance}"
+  deposit-success: "&aDeposited &e${amount}&a into the faction bank."
+  withdraw-success: "&aWithdrew &e${amount}&a from the faction bank."
+  not-enough-personal: "&cYou don't have &e${amount}&c."
+  not-enough-bank: "&cThe faction bank doesn't have &e${amount}&c."
+  invalid-amount: "&cPlease enter a valid amount."
+
+# ============================================================
+# Relations
+# ============================================================
+relation:
+  ally-request: "&aRequested alliance with &e{faction}&a."
+  ally-established: "&aAlliance established with &e{faction}&a!"
+  truce-request: "&aRequested truce with &e{faction}&a."
+  truce-established: "&aTruce established with &e{faction}&a."
+  neutral: "&aYour relation with &e{faction}&a is now neutral."
+  enemy: "&cYou are now enemies with &e{faction}&c."
+  received-ally: "&e{faction}&a wants to ally with you. Use &e/f ally {faction}&a to accept."
+  received-truce: "&e{faction}&7 wants a truce with you. Use &e/f truce {faction}&7 to accept."
+  received-enemy: "&c{faction}&c has declared you as enemies."
+  cannot-self: "&cYou cannot change relations with your own faction."
+
+# ============================================================
+# Power
+# ============================================================
+power:
+  current: "&6Power: &e{power}&7/&e{max}"
+  faction: "&6Faction Power: &e{power}&7/&e{max}"
+  gained: "&aYou gained &e{amount}&a power."
+  lost: "&cYou lost &e{amount}&c power."
+  boost-set: "&aSet power boost for &e{faction}&a to &e{amount}&a."
+
+# ============================================================
+# Protection Messages
+# ============================================================
+protection:
+  cannot-build: "&cYou cannot build in &e{faction}&c's territory."
+  cannot-break: "&cYou cannot break blocks in &e{faction}&c's territory."
+  cannot-interact: "&cYou cannot use that in &e{faction}&c's territory."
+  cannot-container: "&cYou cannot access containers in &e{faction}&c's territory."
+  cannot-pvp: "&cYou cannot attack players in &e{faction}&c's territory."
+  cannot-pvp-ally: "&cYou cannot attack allies!"
+  cannot-pvp-faction: "&cYou cannot attack faction members!"
+  raid-disabled: "&eRaids are disabled in this faction's territory."
+
+# ============================================================
+# Territory Entry Messages
+# ============================================================
+territory:
+  enter-wilderness: "&2Wilderness"
+  enter-safezone: "&6SafeZone"
+  enter-warzone: "&cWarZone"
+  enter-faction: "{relation_color}{faction}"
+  description: "&7 - {description}"
+
+# ============================================================
+# Flight
+# ============================================================
+fly:
+  enabled: "&aFaction flight enabled."
+  disabled: "&cFaction flight disabled."
+  not-in-territory: "&cYou can only fly in your faction's territory."
+  enemy-nearby: "&cFlight disabled - enemy nearby!"
+
+# ============================================================
+# Chat
+# ============================================================
+chat:
+  faction-mode: "&aYou are now chatting in faction chat."
+  ally-mode: "&eYou are now chatting in ally chat."
+  public-mode: "&7You are now chatting publicly."
+  faction-format: "&2[Faction] {role} {player}&f: {message}"
+  ally-format: "&d[Ally] {faction} {player}&f: {message}"
+
+# ============================================================
+# Information Display
+# ============================================================
+show:
+  header: "&6&m----------&6 {faction} &6&m----------"
+  description: "&7{description}"
+  age: "&7Age: &f{age} days"
+  land-power: "&7Land/Power: &f{land}&7/&f{power}&7/&f{maxpower}"
+  bank: "&7Bank: &f${balance}"
+  allies: "&7Allies: &f{allies}"
+  truces: "&7Truces: &f{truces}"
+  enemies: "&7Enemies: &f{enemies}"
+  online: "&7Online: &f{online}&7/&f{total}"
+  leader: "&6Leader: &f{leader}"
+  officers: "&eOfficers: &f{officers}"
+  members: "&aMembers: &f{members}"
+  recruits: "&7Recruits: &f{recruits}"
+  footer: "&6&m---------------------------------"
+
+list:
+  header: "&6&m---------&6 Faction List ({page}/{pages}) &6&m---------"
+  entry: "&7{rank}. {relation_color}{faction} &7({online}/{total} online)"
+  footer: "&7Use &e/f list {next}&7 for the next page."
+
+# ============================================================
+# Map
+# ============================================================
+map:
+  header: "&6Faction Map:"
+  compass: "&e{n}&7-{e}-{s}-{w}"
+  legend: "&7You: &e+ &7| Claimed: &a# &7| Wilderness: &8-"
+
+# ============================================================
+# Status/Admin
+# ============================================================
+status:
+  header: "&6&m--------&6 Faction Status &6&m--------"
+  power-summary: "&7Total Power: &f{power}&7/&f{max}"
+  member-summary: "&7Members Online: &f{online}&7/&f{total}"
+
+admin:
+  bypass-enabled: "&aAdmin bypass mode enabled."
+  bypass-disabled: "&cAdmin bypass mode disabled."
+  override-enabled: "&aTerritory override enabled."
+  override-disabled: "&cTerritory override disabled."
+
+# ============================================================
+# Backup
+# ============================================================
+backup:
+  starting: "&eStarting backup... This may take a moment."
+  success: "&aBackup created successfully!"
+  file-info: "&7File: &f{filename}"
+  size-info: "&7Size: &f{size}"
+  failed: "&cBackup failed! Check console for details."
+  no-permission: "&cYou don't have permission to create backups."
+  list-header: "&6Available Backups:"
+  list-entry: "&7- &f{filename} &7({size})"
+  list-empty: "&7No backups found."
+  list-hint: "&7Use &e/f admin backup &7to create one."
+  list-location: "&7Backups are stored in: &f{path}"
+  restore-success: "&aBackup restored successfully!"
+  restore-not-found: "&cBackup file not found: {filename}"
+  restore-failed: "&cFailed to restore backup! Check console for details."
+
+# ============================================================
+# Flags
+# ============================================================
+flag:
+  set: "&aFlag &e{flag}&a set to &e{value}&a."
+  current: "&7Flag &e{flag}&7: &f{value}"
+  list-header: "&6Faction Flags:"
+  invalid: "&cUnknown flag: {flag}"
+
+# ============================================================
+# Permissions
+# ============================================================
+perm:
+  set: "&aPermission &e{perm}&a updated for &e{role}&a."
+  current: "&7Permission &e{perm}&7: {roles}"
+  list-header: "&6Faction Permissions:"
+  invalid: "&cUnknown permission: {perm}"
+
+# ============================================================
+# Help
+# ============================================================
+help:
+  header: "&6&m---------&6 Factions Help ({page}/{pages}) &6&m---------"
+  entry: "&e{command} &7- {description}"
+  footer: "&7Use &e/f help {next}&7 for the next page."
+
+# ============================================================
+# Grace Period
+# ============================================================
+grace-period:
+  active: "&aYour faction is protected for {time} remaining."
+  ended: "&eYour faction's grace period has ended. You can now be attacked!"
+  protected: "&7This faction is currently protected (grace period)."
+
+# ============================================================
+# Raid Shield
+# ============================================================
+raid-shield:
+  active: "&eRaid shield is active until {time}."
+  inactive: "&cRaid shield is not currently active."
+  protected: "&7This faction is currently protected by raid shield."
+
+# ============================================================
+# Events
+# ============================================================
+events:
+  faction-created: "&a{player} created the faction &e{faction}&a!"
+  faction-disbanded: "&c{faction} has been disbanded by {player}."
+  player-joined: "&e{player} joined {faction}."
+  player-left: "&e{player} left {faction}."
+  player-kicked: "&e{player} was kicked from {faction}."
+  leadership-transferred: "&e{old_leader} transferred leadership to {new_leader}."
+
+# ============================================================
+# Misc
+# ============================================================
+reload:
+  success: "&aConfiguration reloaded successfully."
+
+version:
+  info: "&6Factions &ev{version}&6 by &e{author}"

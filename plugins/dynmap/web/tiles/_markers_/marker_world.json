@@ -1,8 +1,13 @@
-{"sets": {"markers": {"hide": false,"circles": {}
+{"sets": {"factions.markerset": {"hide": false,"circles": {}
 ,"areas": {}
-,"label": "Markers","markers": {"_spawn_world": {"markup": false,"x": 9216.00,"icon": "world","y": 63.00,"dim": "16x16","z": -3072.00,"label": "Spawn"}
+,"label": "Factions","markers": {}
+,"lines": {}
+,"layerprio": 0}
+,"markers": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "Markers","markers": {"_spawn_world": {"markup": false,"x": -32.00,"icon": "world","y": 89.00,"dim": "16x16","z": -48.00,"label": "Spawn"}
 }
 ,"lines": {}
 ,"layerprio": 0}
 }
-,"timestamp": 1780533835077}
+,"timestamp": 1780535776593}
