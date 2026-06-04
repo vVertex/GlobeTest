@@ -1,0 +1,48 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 127.60.92.147
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780535840758
+  login: 1780535785477
+money: '0'
+last-account-name: z69z
+logoutlocation:
+  world: b1353289-32b0-4d7d-80f0-fe7a0b626416
+  world-name: world
+  x: 18441.17204008521
+  y: 210.63031968203867
+  z: 9020.82975868498
+  yaw: -34.72568130493164
+  pitch: 56.5124397277832
+lastlocation:
+  world: b1353289-32b0-4d7d-80f0-fe7a0b626416
+  world-name: world
+  x: 167.95929461501515
+  y: 221.61744160260395
+  z: -165.90081575862058
+  yaw: -97.08139038085938
+  pitch: 33.974212646484375
+homes:
+  home:
+    world: b1353289-32b0-4d7d-80f0-fe7a0b626416
+    world-name: world
+    x: 15676.099709578313
+    y: 63.0
+    z: 8942.492559306496
+    yaw: 16.38861083984375
+    pitch: 9.403708457946777
