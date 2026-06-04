@@ -1,7 +1,6 @@
 {"sets": {"markers": {"hide": false,"circles": {}
 ,"areas": {}
-,"label": "Markers","markers": {"_spawn_world_the_end": {"markup": false,"x": 0.00,"icon": "world","y": 57.00,"dim": "16x16","z": 0.00,"label": "Spawn"}
-}
+,"label": "Markers","markers": {}
 ,"lines": {}
 ,"layerprio": 0}
 ,"factions": {"hide": false,"circles": {}
@@ -10,4 +9,4 @@
 ,"lines": {}
 ,"layerprio": 10}
 }
-,"timestamp": 1780541676272}
+,"timestamp": 1780561577401}

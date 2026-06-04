@@ -4,7 +4,7 @@ godmode: false
 flymode: true
 muted: false
 jailed: false
-ip-address: 127.60.92.147
+ip-address: 127.173.214.107
 afk: false
 socialspy: false
 npc: false
@@ -17,18 +17,18 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1780541649831
-  login: 1780541676517
+  logout: 1780562027056
+  login: 1780561580078
 money: '0'
 last-account-name: z69z
 logoutlocation:
   world: faed26cb-eb49-4e19-aac3-97fde658ecfd
   world-name: world
-  x: 15663.410303769171
-  y: 63.0
-  z: 8949.42812694174
-  yaw: 28.72430419921875
-  pitch: 29.717090606689453
+  x: 15654.797477577646
+  y: 64.0
+  z: 8955.214985137125
+  yaw: -130.73562622070312
+  pitch: 1.4190559387207031
 lastlocation:
   world: faed26cb-eb49-4e19-aac3-97fde658ecfd
   world-name: world

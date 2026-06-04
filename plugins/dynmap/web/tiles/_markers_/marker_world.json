@@ -1,7 +1,6 @@
 {"sets": {"markers": {"hide": false,"circles": {}
 ,"areas": {}
-,"label": "Markers","markers": {"_spawn_world": {"markup": false,"x": 9216.00,"icon": "world","y": 63.00,"dim": "16x16","z": -3072.00,"label": "Spawn"}
-}
+,"label": "Markers","markers": {}
 ,"lines": {}
 ,"layerprio": 0}
 ,"factions": {"hide": false,"circles": {}
@@ -30,4 +29,4 @@
 }
 ,"layerprio": 10}
 }
-,"timestamp": 1780541676271}
+,"timestamp": 1780562007850}
