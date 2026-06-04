@@ -186,7 +186,7 @@ factions:
     included-zones: # The zones that should be considered as wilderness. This is a list of zone names
       - unmanaged
       - default
-    gain-resistance: true # If set to true, the player will gain resistance for 10 seconds when teleporting to the wilderness
+    gain-resistance: false # If set to true, the player will gain resistance for 10 seconds when teleporting to the wilderness
     resistance-duration: 10 # The duration the player will gain resistance for if gain-resistance is set to true. This is the time in seconds
     resistance-amplifier: 5 # The amplifier of the resistance effect
     prevent-spawn-over-liquids: true # If set to true, the player won't be teleported over bodies of water
@@ -221,7 +221,7 @@ factions:
   # This section represents the constants mentioned in the wilderness module documentation.
   # If you have no clue what you're doing here, a good place to start looking would be the claim particle module documentation
   claim-particles:
-    particle-count: 2 # The number of particles that will be spawned
+    particle-count: 1 # The number of particles that will be spawned
     particle-speed: 0 # The speed the particles will have
     particle-spread: 0.1 # The spread of the particles
     block-render-distance: 30 # The distance the particles will be rendered in blocks
@@ -266,8 +266,8 @@ zones:
     # Protection rules - Define how chunks should get protected. They only apply for people not owning the chunk (Except always-protect) has been set to true
     protection:
       # Player damage entity protection
-      player-damage-animal: true # Prevent animals from being damaged in a claim by a player
-      player-damage-villager: true # Prevent villagers from being damaged in a claim by a player
+      player-damage-animal: false # Prevent animals from being damaged in a claim by a player
+      player-damage-villager: false # Prevent villagers from being damaged in a claim by a player
       player-damage-golem: false # Prevent damage to Iron Golems in a claim by a player
       player-damage-armor-stand: true # Prevent damage to armor stands in a claim by a player
       
@@ -283,13 +283,13 @@ zones:
       block-break: true # Prevent breaking blocks in a claim
       block-interaction: true # Prevent interacting with blocks in a claim
       trampling: false # Prevent farmland from being trampled in a claim
-      bucket-usage: false # Prevent using buckets in a claim
+      bucket-usage: true # Prevent using buckets in a claim
       
       # Entity protection
       mob-destruction: false # Prevent mobs from destroying blocks in a claim
       mob-spawn: false # Prevent mobs from spawning in a claim
       entity-spawned-by-egg: true # Prevent spawning entities using spawn eggs in a claim
-      entity-interaction: true # Prevent interacting with entities in a claim
+      entity-interaction: false # Prevent interacting with entities in a claim
       entity-break-hanging: true # Prevent breaking hanging entities (like paintings or itemframes) in a claim
       entity-place: true # Prevent placing entities in a claim
       armor-stand-manipulate: true # Prevent armor stands from being manipulated in a claim (equipping armor, etc)
@@ -300,12 +300,12 @@ zones:
       
       # Explosion protection
       creeper-explosion: false # Prevent creeper explosions in a claim
-      outside-explosions: true # Prevent explosions to damage blocks inside a claim if the explosion originated from outside the claim
+      outside-explosions: false # Prevent explosions to damage blocks inside a claim if the explosion originated from outside the claim
       all-explosions: false # Prevent all explosions to occur in a claim
       
       # Other protections
-      minecart-damage: true # Prevent minecarts being destroyed in a claim
-      projectiles: true # Prevent projectiles from damaging entities in a claim
+      minecart-damage: false # Prevent minecarts being destroyed in a claim
+      projectiles: false # Prevent projectiles from damaging entities in a claim
   safezone:
     announce-title: true # True will allow this zone to send titles to the player - Faction claims and no faction claims
     allow-claiming: false # Set to true will allow factions to claim their chunks in these regions
