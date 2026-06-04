@@ -479,128 +479,128 @@ info:
     zombified_piglin: Zombified piglin
   # Avoid adding color codes to the enchant name
   EnchantNames:
-    silk_touch: Silk_Touch
-    binding_curse: Binding_Curse
-    fortune: Fortune
-    multishot: Multishot
-    breach: Breach
-    knockback: Knockback
-    mending: Mending
-    power: Power
     blast_protection: Blast_Protection
-    loyalty: Loyalty
-    piercing: Piercing
+    looting: Looting
+    vanishing_curse: Vanishing_Curse
+    mending: Mending
+    soul_speed: Soul_Speed
+    luck_of_the_sea: Luck_Of_The_Sea
+    depth_strider: Depth_Strider
+    impaling: Impaling
+    efficiency: Efficiency
     fire_aspect: Fire_Aspect
     fire_protection: Fire_Protection
-    smite: Smite
-    looting: Looting
-    sweeping_edge: Sweeping_Edge
-    feather_falling: Feather_Falling
-    thorns: Thorns
-    density: Density
-    punch: Punch
-    lunge: Lunge
-    frost_walker: Frost_Walker
-    soul_speed: Soul_Speed
-    bane_of_arthropods: Bane_Of_Arthropods
-    quick_charge: Quick_Charge
-    efficiency: Efficiency
-    flame: Flame
-    projectile_protection: Projectile_Protection
-    sharpness: Sharpness
-    protection: Protection
-    aqua_affinity: Aqua_Affinity
-    riptide: Riptide
-    vanishing_curse: Vanishing_Curse
-    wind_burst: Wind_Burst
-    impaling: Impaling
     infinity: Infinity
+    protection: Protection
+    wind_burst: Wind_Burst
+    feather_falling: Feather_Falling
+    binding_curse: Binding_Curse
+    sharpness: Sharpness
+    loyalty: Loyalty
+    frost_walker: Frost_Walker
+    lunge: Lunge
+    smite: Smite
+    flame: Flame
+    breach: Breach
+    quick_charge: Quick_Charge
+    power: Power
     swift_sneak: Swift_Sneak
-    lure: Lure
-    luck_of_the_sea: Luck_Of_The_Sea
-    channeling: Channeling
-    respiration: Respiration
-    depth_strider: Depth_Strider
     unbreaking: Unbreaking
+    riptide: Riptide
+    fortune: Fortune
+    punch: Punch
+    thorns: Thorns
+    knockback: Knockback
+    silk_touch: Silk_Touch
+    aqua_affinity: Aqua_Affinity
+    channeling: Channeling
+    projectile_protection: Projectile_Protection
+    sweeping_edge: Sweeping_Edge
+    density: Density
+    multishot: Multishot
+    bane_of_arthropods: Bane_Of_Arthropods
+    respiration: Respiration
+    piercing: Piercing
+    lure: Lure
   PotionEffectAliases:
-    dolphinsgrace:
-    - Dolphins grace
-    haste:
-    - Haste
-    blindness:
-    - Blindness
-    glowing:
-    - Glowing
-    resistance:
-    - Resistance
-    slowfalling:
-    - Slow falling
-    saturation:
-    - Saturation
-    raidomen:
-    - Raid omen
-    regeneration:
-    - Regeneration
-    jumpboost:
-    - Jump boost
-    wither:
-    - Wither
-    poison:
-    - Poison
-    miningfatigue:
-    - Mining fatigue
-    levitation:
-    - Levitation
-    windcharged:
-    - Wind charged
-    infested:
-    - Infested
-    badomen:
-    - Bad omen
-    darkness:
-    - Darkness
-    weakness:
-    - Weakness
-    fireresistance:
-    - Fire resistance
-    hunger:
-    - Hunger
-    trialomen:
-    - Trial omen
-    invisibility:
-    - Invisibility
-    healthboost:
-    - Health boost
-    nightvision:
-    - Night vision
-    strength:
-    - Strength
-    speed:
-    - Speed
-    nausea:
-    - Nausea
-    instantdamage:
-    - Instant damage
     luck:
     - Luck
-    oozing:
-    - Oozing
+    resistance:
+    - Resistance
+    weakness:
+    - Weakness
+    haste:
+    - Haste
     slowness:
     - Slowness
+    healthboost:
+    - Health boost
+    trialomen:
+    - Trial omen
+    oozing:
+    - Oozing
+    regeneration:
+    - Regeneration
+    strength:
+    - Strength
     instanthealth:
     - Instant health
-    heroofthevillage:
-    - Hero of the village
-    weaving:
-    - Weaving
-    waterbreathing:
-    - Water breathing
-    absorption:
-    - Absorption
-    unluck:
-    - Unluck
+    saturation:
+    - Saturation
+    slowfalling:
+    - Slow falling
     conduitpower:
     - Conduit power
+    dolphinsgrace:
+    - Dolphins grace
+    levitation:
+    - Levitation
+    blindness:
+    - Blindness
+    waterbreathing:
+    - Water breathing
+    badomen:
+    - Bad omen
+    fireresistance:
+    - Fire resistance
+    jumpboost:
+    - Jump boost
+    raidomen:
+    - Raid omen
+    weaving:
+    - Weaving
+    poison:
+    - Poison
+    unluck:
+    - Unluck
+    glowing:
+    - Glowing
+    heroofthevillage:
+    - Hero of the village
+    instantdamage:
+    - Instant damage
+    hunger:
+    - Hunger
+    miningfatigue:
+    - Mining fatigue
+    nightvision:
+    - Night vision
+    wither:
+    - Wither
+    absorption:
+    - Absorption
+    nausea:
+    - Nausea
+    invisibility:
+    - Invisibility
+    speed:
+    - Speed
+    darkness:
+    - Darkness
+    infested:
+    - Infested
+    windcharged:
+    - Wind charged
 dialog:
   signEditor: Sign Editor
   update: Update

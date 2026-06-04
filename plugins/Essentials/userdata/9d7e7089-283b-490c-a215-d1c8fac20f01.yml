@@ -17,18 +17,18 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1780540738481
-  login: 1780540670093
+  logout: 1780541649831
+  login: 1780541676517
 money: '0'
 last-account-name: z69z
 logoutlocation:
   world: faed26cb-eb49-4e19-aac3-97fde658ecfd
   world-name: world
-  x: 15672.921161454518
+  x: 15663.410303769171
   y: 63.0
-  z: 8954.548015864882
-  yaw: 55.94134521484375
-  pitch: 30.635286331176758
+  z: 8949.42812694174
+  yaw: 28.72430419921875
+  pitch: 29.717090606689453
 lastlocation:
   world: faed26cb-eb49-4e19-aac3-97fde658ecfd
   world-name: world
