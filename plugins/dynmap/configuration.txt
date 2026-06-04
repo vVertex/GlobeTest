@@ -80,9 +80,9 @@ components:
   #  # Optional - make player hidden when they are under cover (#=sky light level,0=underground,15=open to sky)
   #  hideifundercover: 14
   #  # (Optional) if true, players that are crouching/sneaking will be hidden 
-    hideifsneaking: false
+    hideifsneaking: true
     # optional, if true, players that are in spectator mode will be hidden
-    hideifspectator: false
+    hideifspectator: true
     # If true, player positions/status is protected (login with ID with dynmap.playermarkers.seeall permission required for info other than self)
     protected-player-info: false
     # If true, hide players with invisibility potion effects active
@@ -126,7 +126,7 @@ components:
     # Default marker set for sign markers
     default-sign-set: markers
     # (optional) add spawn point markers to standard marker layer
-    showspawn: true
+    showspawn: false
     spawnicon: world
     spawnlabel: "Spawn"
     # (optional) layer for showing offline player's positions (for 'maxofflinetime' minutes after logoff)
@@ -135,7 +135,7 @@ components:
     offlineicon: offlineuser
     offlinehidebydefault: true
     offlineminzoom: 0
-    maxofflinetime: 30
+    maxofflinetime: 0
     # (optional) layer for showing player's spawn beds
     showspawnbeds: false
     spawnbedlabel: "Spawn Beds"
