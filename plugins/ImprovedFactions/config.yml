@@ -120,14 +120,14 @@ factions:
     # It's used in an exponential growth function, so don't make it too big
     accumulation-inactive-multiplier: 2
     base-claim-power-cost: 5 # The base power cost for claiming a chunk
-    claim-power-cost-growth: 1.1 # exponentially grows the power cost of claims.
+    claim-power-cost-growth: 1 # exponentially grows the power cost of claims.
     # This is the amount of power each claim costs a faction. Note that this will be withdrawn even when the faction is offline,
     # making it possible for them getting vulnerable while being offline
     claim-power-keep: 1
     player-death-cost: 5 # How much power the faction loses when a player dies
     allow-overclaiming: true # If set to true, factions can overclaim other factions by starting a siege
     siege: # Sieges are needed for over-claiming to be possible
-      breach-progress: 1.0 # This is the progress an intruder adds to the overall siege's progress when joining it
+      breach-progress: 0.5 # This is the progress an intruder adds to the overall siege's progress when joining it
       resistance-progress: 0.5 # This is the amount of progress a defender is blocking by joining the defense of a siege
       recovery-speed: 1.0 # Define how fast the claim recovers its integrity
   
@@ -181,8 +181,8 @@ factions:
   # This section represents the constants mentioned in the wilderness module documentation.
   # If you have no clue what you're doing here, a good place to start looking would be the wilderness module documentation
   wilderness:
-    cooldown-unit: SECONDS # The time unit this value will be interpreted as. Some more common possibilities are: SECONDS, MINUTES, HOURS and DAYS
-    cooldown-value: 30 # The time the player has to wait before being able to use the command again
+    cooldown-unit: HOURS # The time unit this value will be interpreted as. Some more common possibilities are: SECONDS, MINUTES, HOURS and DAYS
+    cooldown-value: 4 # The time the player has to wait before being able to use the command again
     included-zones: # The zones that should be considered as wilderness. This is a list of zone names
       - unmanaged
       - default
