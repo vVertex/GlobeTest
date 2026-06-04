@@ -58,7 +58,7 @@ factions:
       - send-invites
       - view-power
       - teleport-home
-    Elder:
+    Officer:
       priority: 10
       default-permissions:
       - send-invites
