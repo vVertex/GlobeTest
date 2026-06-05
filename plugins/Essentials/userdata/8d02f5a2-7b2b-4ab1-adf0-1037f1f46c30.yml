@@ -17,24 +17,24 @@ timestamps:
   mute: 0
   jail: 0
   onlinejail: 0
-  logout: 1780559310197
-  login: 1780559294481
+  logout: 1780618464151
+  login: 1780618087582
 money: '0'
 last-account-name: NoSins
 logoutlocation:
   world: faed26cb-eb49-4e19-aac3-97fde658ecfd
   world-name: world
-  x: 15657.153161566508
+  x: 15656.741606068588
   y: 63.0
-  z: 8943.563230685051
-  yaw: -13.484769821166992
-  pitch: 18.977012634277344
+  z: 8940.590010164045
+  yaw: 67.50927734375
+  pitch: 29.375652313232422
 lastlocation:
   world: faed26cb-eb49-4e19-aac3-97fde658ecfd
   world-name: world
-  x: 9216.5
-  y: 61.54469319856415
-  z: -3071.5
-  yaw: -76.26770782470703
-  pitch: 6.952890872955322
+  x: 15671.96248689016
+  y: 63.0
+  z: 8957.740311982678
+  yaw: 152.58253479003906
+  pitch: 22.5068302154541
 nickname: §5NoSins

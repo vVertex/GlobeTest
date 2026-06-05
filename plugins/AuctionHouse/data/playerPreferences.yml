@@ -5,3 +5,5 @@ players:
     configuration: '{"currentSort":"HIGHEST_PRICE"}'
   2e22e15e-c158-4a3f-b638-e88f57962ff7:
     configuration: '{"currentSort":"HIGHEST_PRICE"}'
+  80e7c4c3-8417-4e4b-85c9-4231b710a6e9:
+    configuration: '{"currentSort":"HIGHEST_PRICE","currentPlayer":"80e7c4c3-8417-4e4b-85c9-4231b710a6e9"}'

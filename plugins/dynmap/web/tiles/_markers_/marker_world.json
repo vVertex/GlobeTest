@@ -7,6 +7,9 @@
 ,"areas": {"978-558-world": {"fillcolor": "#DB3D03","ytop": 64.00,"color": "#DB3D03","markup": true,"x": [15648.00,15664.00]
 ,"weight": 0,"z": [8928.00,8944.00]
 ,"ybottom": 64.00,"label": "<p style=\"font-weight:700;text-align:center\">gulag<\/p><hr \/><div style=\"margin-bottom:10px\">Owner: <span style=\"font-weight:700\">z69z<\/span><\/div><div style=\"margin-bottom:10px\">Max Power: <span style=\"font-weight:700\">100<\/span><\/div>","opacity": 0.00,"fillopacity": 0.30}
+,"978-564-world": {"fillcolor": "#450979","ytop": 64.00,"color": "#450979","markup": true,"x": [15648.00,15664.00]
+,"weight": 0,"z": [9024.00,9040.00]
+,"ybottom": 64.00,"label": "<p style=\"font-weight:700;text-align:center\">Vertex<\/p><hr \/><div style=\"margin-bottom:10px\">Owner: <span style=\"font-weight:700\">vVertex<\/span><\/div><div style=\"margin-bottom:10px\">Max Power: <span style=\"font-weight:700\">100<\/span><\/div>","opacity": 0.00,"fillopacity": 0.30}
 ,"978-559-world": {"fillcolor": "#DB3D03","ytop": 64.00,"color": "#DB3D03","markup": true,"x": [15648.00,15664.00]
 ,"weight": 0,"z": [8944.00,8960.00]
 ,"ybottom": 64.00,"label": "<p style=\"font-weight:700;text-align:center\">gulag<\/p><hr \/><div style=\"margin-bottom:10px\">Owner: <span style=\"font-weight:700\">z69z<\/span><\/div><div style=\"margin-bottom:10px\">Max Power: <span style=\"font-weight:700\">100<\/span><\/div>","opacity": 0.00,"fillopacity": 0.30}
@@ -18,7 +21,11 @@
 ,"ybottom": 64.00,"label": "<p style=\"font-weight:700;text-align:center\">Brenden<\/p><hr \/><div style=\"margin-bottom:10px\">Owner: <span style=\"font-weight:700\">NoSins<\/span><\/div><div style=\"margin-bottom:10px\">Max Power: <span style=\"font-weight:700\">100<\/span><\/div>","opacity": 0.00,"fillopacity": 0.30}
 }
 ,"label": "Factions","markers": {}
-,"lines": {"925df556-be3d-47c2-9676-c80bcddceafa-0": {"color": "#A656C8","markup": false,"x": [15760.00,15776.00,15776.00,15760.00,15760.00]
+,"lines": {"8b7c0ed5-e5c6-4e48-bf1c-a2cedcc096e3-0": {"color": "#450979","markup": false,"x": [15648.00,15664.00,15664.00,15648.00,15648.00]
+,"y": [64.00,64.00,64.00,64.00,64.00]
+,"weight": 3,"z": [9024.00,9024.00,9040.00,9040.00,9024.00]
+,"label": "","opacity": 0.50}
+,"925df556-be3d-47c2-9676-c80bcddceafa-0": {"color": "#A656C8","markup": false,"x": [15760.00,15776.00,15776.00,15760.00,15760.00]
 ,"y": [64.00,64.00,64.00,64.00,64.00]
 ,"weight": 3,"z": [8896.00,8896.00,8912.00,8912.00,8896.00]
 ,"label": "","opacity": 0.50}
@@ -29,4 +36,4 @@
 }
 ,"layerprio": 10}
 }
-,"timestamp": 1780562007850}
+,"timestamp": 1780618751041}

@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: true
+muted: false
+jailed: false
+ip-address: 127.173.214.107
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1780597969648
+  login: 1780592315018
+money: '0'
+last-account-name: vVertex
+lastlocation:
+  world: faed26cb-eb49-4e19-aac3-97fde658ecfd
+  world-name: world
+  x: 9216.5
+  y: 59.56932702920398
+  z: -3071.5
+  yaw: -53.25689697265625
+  pitch: 12.437732696533203
+logoutlocation:
+  world: faed26cb-eb49-4e19-aac3-97fde658ecfd
+  world-name: world
+  x: 15660.14066824343
+  y: 63.0
+  z: 8921.805982331436
+  yaw: -88.89501953125
+  pitch: 31.62264060974121
