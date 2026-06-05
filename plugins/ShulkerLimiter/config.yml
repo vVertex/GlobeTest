@@ -1,0 +1,17 @@
+# ShulkerLimiter Configuration
+# ---------------------------------
+
+# Maximum number of shulker boxes a player may have in their inventory at once.
+max-shulkers-in-inventory: 3
+
+# If true, players cannot place shulker boxes into ender chests.
+block-shulkers-in-ender-chests: true
+
+# Number of rows shulker boxes have when opened (1–3). Default vanilla is 3.
+shulker-rows: 1
+
+# Messages (supports & color codes)
+messages:
+  too-many-shulkers: "&cYou can only carry &e{max} &cshulker boxes at a time!"
+  no-shulker-in-ender-chest: "&cYou cannot place shulker boxes inside ender chests!"
+  plugin-reloaded: "&aShulkerLimiter config reloaded."

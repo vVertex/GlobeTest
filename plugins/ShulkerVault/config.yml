@@ -1,0 +1,19 @@
+# Maximum number of Vault Shulkers a player may hold across inventory and enderchest.
+shulker-limit: 3
+
+# Display name of the custom shulker item. Supports legacy color codes (&x).
+shulker-display-name: "&5Vault Shulker"
+
+# Material used for the custom shulker item. Must be a valid shulker box material.
+shulker-material: "PURPLE_SHULKER_BOX"
+
+messages:
+  limit-reached: "&cYou already have the maximum of {limit} Vault Shulkers!"
+  pickup-blocked: "&cYou cannot pick up more Vault Shulkers! Limit: {limit}"
+  no-permission: "&cYou don't have permission to do that."
+  shulker-given-sender: "&aGave a Vault Shulker to {player}."
+  shulker-given-target: "&aYou have been given a Vault Shulker."
+  target-at-limit: "&c{player} already has the maximum Vault Shulkers ({limit})."
+  player-not-found: "&cPlayer not found."
+  invalid-uuid: "&cInvalid UUID format."
+  shulker-removed: "&aVault Shulker {uuid} removed from storage."
